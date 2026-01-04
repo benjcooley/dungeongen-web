@@ -1,0 +1,3 @@
+dungeongen>=0.1.11
+gunicorn>=21.0.0
+
